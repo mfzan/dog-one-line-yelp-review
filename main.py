@@ -10,7 +10,7 @@ import os
 
 REVIEW = (
     "The vacuum is a loud beast that eats all the good smells, "
-    "so I barked at it, bit the hose, and hid behind the couch "
+    "so I barked at it, bit its hose, and hid behind the couch "
     "\u2014 it won, but I kept the couch. \u2605\u2606\u2606\u2606\u2606"
 )
 

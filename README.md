@@ -12,7 +12,7 @@ A one-line Yelp review written by a dog about the vacuum cleaner: a loud rival b
 python3 main.py
 ```
 
-This writes the review to `/output/entry.txt` (mode 0644).
+This writes the review to `/output/entry.txt` (mode 0644). The review is 153 characters, one line, one star.
 
 ---
 
